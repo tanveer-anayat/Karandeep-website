@@ -168,21 +168,3 @@ figcaption{font-size:14px;color:var(--soft);margin-top:10px}
 .bl .author,.bl .pn a {background:#FFFFFF;}
 .bl .pn a:hover {border-color:#829478;}
 #prog {background:#526B50;}
-/* Full width, same edges as the header */
-body main{
-  width: 100% !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding-inline: var(--gutter, clamp(20px, 4.5vw, 72px)) !important;
-  box-sizing: border-box;
-}
-body main :is(div, section, article, header, figure){
-  max-width: none !important;
-}
-body main > *,
-body main :is(section, article){
-  width: auto !important;
-  margin-inline: 0 !important;
-  padding-inline: 0 !important;
-}
-body main :is(figure img, .cover img){ width: 100%; object-fit: cover; }

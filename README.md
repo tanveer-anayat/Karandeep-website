@@ -15,3 +15,7 @@ Run `python3 -m http.server 8000` here and open http://localhost:8000/.
 
 ## Notes
 The existing contact forms open email or WhatsApp drafts; no server or database is included. Original external blog image URLs remain online dependencies; their availability was not confirmed. Embedded supplied images were extracted into `assets/images/`. Existing live canonical metadata is retained for the original site. Review canonical URLs before publishing to a permanent different domain.
+
+## Services and FAQ refinement
+
+Added services.html and faq.html, with shared editorial.css and editorial.js. Shared navigation now points to both dedicated pages. Original hourly rates were retained; new AI/mobile offerings have no invented rate. New FAQ answers describe discussion of terms rather than fixed commercial policies; confirm before publishing. Project images use the supplied external URLs with a visible fallback; live availability was not verified.
