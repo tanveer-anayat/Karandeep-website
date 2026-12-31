@@ -1,0 +1,44 @@
+
+/* Icons: Font Awesome Free (CC BY 4.0) for brands, Lucide (ISC) for the rest.
+   Theme: the page's own ink, sage and the deep green used by the contact form. */
+.rx{--deep:var(--contact-deep,#405840);--deeper:#344d35;--ease:cubic-bezier(.22,1,.36,1)}
+.rx .rx-ico{background:#fff;border:1px solid var(--line);color:var(--deep);box-shadow:0 1px 2px rgba(30,51,31,.05);transition:background-color .35s var(--ease),border-color .35s var(--ease),color .35s var(--ease),box-shadow .35s var(--ease)}
+.rx .rx-ico svg.rx-fill{fill:currentColor;stroke:none;width:20px;height:20px}
+.rx .rx-meta .rx-ico svg.rx-fill{width:22px;height:22px}
+.rx .rx-list li:first-child .rx-meta .rx-ico svg.rx-fill{width:30px;height:30px}
+.rx .rx-ico svg{transition:scale .45s var(--ease)}
+.rx-list a:hover .rx-ico,.rx-list a:focus-visible .rx-ico,.rx-acc [open] summary .rx-ico{background:var(--deep);border-color:var(--deep);color:#fff;box-shadow:0 10px 18px -10px rgba(38,64,38,.55)}
+.rx-list a:hover .rx-ico svg,.rx-acc summary:hover .rx-ico svg{scale:1.12}
+.rx-acc summary:hover .rx-ico{border-color:var(--sage)}
+
+/* arrow leaves and returns through the circle */
+.rx-circle{overflow:hidden}
+.rx-list a:hover .rx-circle,.rx-notes .rx-more:hover .rx-circle{background:var(--deep);border-color:var(--deep);color:#fff}
+.rx-list a:hover .rx-circle svg,.rx-notes .rx-more:hover .rx-circle svg{animation:rxThrough .55s var(--ease)}
+
+@keyframes rxThrough{45%{transform:translate(170%,-170%)}46%{transform:translate(-170%,170%)}}
+@keyframes rxRise{45%{transform:translateY(-200%)}46%{transform:translateY(200%)}}
+
+/* rows: soft tint grows from the left */
+.rx-list a,.rx-acc summary{position:relative;isolation:isolate}
+.rx-list a::before,.rx-acc summary::before{content:"";position:absolute;inset:0 -16px;z-index:-1;border-radius:14px;background:#F0F4EC;opacity:0;transform:scaleX(.96);transition:opacity .35s var(--ease),transform .45s var(--ease)}
+.rx-list a:hover::before,.rx-list a:focus-visible::before,.rx-acc summary:hover::before{opacity:1;transform:none}
+.rx-list a::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--deep);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.rx-list a:hover::after,.rx-list a:focus-visible::after{transform:scaleX(1)}
+.rx-acc summary:hover,.rx-list a:hover .rx-title{color:var(--deep)}
+.rx-acc [open] summary .rx-q{color:var(--deep)}
+.rx-acc [open] .rx-plus{background:var(--deep);border-color:var(--deep)}
+.rx-acc [open]>div{animation:rxFade .5s var(--ease) both}
+@keyframes rxFade{from{opacity:0;transform:translateY(-6px)}}
+
+/* buttons and footer links */
+.rx-cols aside .btn{background:var(--deep);border-color:var(--deep);transition:background-color .3s,box-shadow .35s var(--ease),transform .35s var(--ease)}
+.rx-cols aside .btn:hover{background:var(--deeper);border-color:var(--deeper);box-shadow:0 14px 22px -12px rgba(38,64,38,.6)}
+
+
+
+/* gentle entrance, added only when motion is allowed */
+.rx-reveal{opacity:0;translate:0 18px}
+.rx-reveal{transition:opacity .7s var(--ease) var(--d,0ms),translate .7s var(--ease) var(--d,0ms)}
+.rx-reveal.in{opacity:1;translate:0 0}
+@media(prefers-reduced-motion:reduce){.rx *,.rx *::before,.rx *::after{animation:none!important;transition:none!important}}

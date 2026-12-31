@@ -1,0 +1,5 @@
+
+/* Expertise: solid rounded layer edges, built from sub-pixel steps */
+.stk-plate{--hl:.95;border-radius:30px;border:1px solid #DDE5D7;box-shadow:inset -1px 1px 0 rgba(255,255,255,var(--hl)),inset 1px -1px 0 rgba(255,255,255,var(--hl)),-0.75px 0.75px 0 #D3DECC,-1.5px 1.5px 0 #D3DECC,-2.25px 2.25px 0 #D3DECC,-3px 3px 0 #D3DECC,-3.75px 3.75px 0 #D3DECC,-4.5px 4.5px 0 #D3DECC,-5.25px 5.25px 0 #C2D0BA,-6px 6px 0 #C2D0BA,-6.75px 6.75px 0 #C2D0BA,-7.5px 7.5px 0 #AFBFA7,-30px 32px 40px -16px rgba(31,51,35,.24)}
+.stk-plate.on{--hl:.18;border-color:#587453;box-shadow:inset -1px 1px 0 rgba(255,255,255,var(--hl)),inset 1px -1px 0 rgba(255,255,255,var(--hl)),-0.75px 0.75px 0 #2B4530,-1.5px 1.5px 0 #2B4530,-2.25px 2.25px 0 #2B4530,-3px 3px 0 #2B4530,-3.75px 3.75px 0 #2B4530,-4.5px 4.5px 0 #2B4530,-5.25px 5.25px 0 #1D3222,-6px 6px 0 #1D3222,-6.75px 6.75px 0 #1D3222,-7.5px 7.5px 0 #122016,-30px 32px 40px -16px rgba(31,51,35,.4)}
+.stk-plate.hot:not(.on){border-color:#A9BC9F}

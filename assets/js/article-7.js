@@ -1,0 +1,1 @@
+(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('reveal-ready');observer.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.bl .card').forEach(c=>observer.observe(c));})();

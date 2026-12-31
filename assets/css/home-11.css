@@ -1,0 +1,10 @@
+
+/* One white card that fits its text */
+#process .flow .pcard{display:contents}
+@media(min-width:901px){
+#process .flow li.on .pcard{display:block;position:absolute;z-index:2;inset:auto auto 24px 24px!important;height:auto!important;min-height:0!important;width:min(430px,calc(100% - 48px));box-sizing:border-box;padding:24px 28px;border-radius:20px;background:#fff}
+#process .flow li.on .pcard h3,#process .flow li.on .pcard p{position:static!important;width:auto!important;height:auto!important;max-height:none!important;margin:0;padding:0!important;background:none!important;animation:none!important;transform:none;writing-mode:horizontal-tb}
+#process .flow li.on .pcard p{margin-top:10px}
+#process .flow.pc-wait li.on .pcard{opacity:0}
+}
+@media(prefers-reduced-motion:no-preference) and (min-width:901px){#process .flow:not(.pc-wait) li.on .pcard{animation:pc-in 1s ease .5s backwards}}

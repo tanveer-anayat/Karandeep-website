@@ -1,0 +1,4 @@
+(function(){if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+var q="main .head,#work .project .meta,#work .project .shot,#services .expert-composition article,#about .statement,#about .stats,#process .flow,.rx-list li,.rx-acc details";
+var io=new IntersectionObserver(function(es){var n=0;es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;io.unobserve(t);t.style.setProperty("--twd",(Math.min(n++,3)*.15)+"s");t.classList.replace("tw-wait","tw-in");t.addEventListener("animationend",function h(a){if(a.target===t&&a.animationName.indexOf("tw-")===0){t.classList.remove("tw-in");t.removeEventListener("animationend",h)}})})},{rootMargin:"0px 0px -10% 0px"});
+[].forEach.call(document.querySelectorAll(q),function(el,i){if(el.getBoundingClientRect().top<innerHeight)return;el.style.setProperty("--tw","tw-swing");el.classList.add("tw-wait");io.observe(el)})})()

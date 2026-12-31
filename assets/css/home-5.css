@@ -1,0 +1,27 @@
+
+/* Expertise: motion pass. One easing curve, longer overlaps, staggered entry */
+@property --p1{syntax:"<color>";inherits:false;initial-value:#fff}
+@property --p2{syntax:"<color>";inherits:false;initial-value:#F4F7F1}
+.stk{--ease:cubic-bezier(.22,1,.36,1)}
+.stk-list{align-self:start;margin-top:40px}
+.stk-world{transition:transform .9s var(--ease)}
+.stk-plate,.stk-plate.on{background:linear-gradient(135deg,var(--p1),var(--p2) 78%)}
+.stk-plate.on{--p1:#4C6A49;--p2:#22392A}
+.stk-plate{transition:transform .9s var(--ease),translate .5s var(--ease),opacity .7s ease,--p1 .6s ease,--p2 .6s ease,border-color .6s ease,box-shadow .6s ease}
+.stk-plate:nth-child(2){transition-delay:40ms}.stk-plate:nth-child(3){transition-delay:80ms}.stk-plate:nth-child(4){transition-delay:120ms}.stk-plate:nth-child(5){transition-delay:160ms}
+.stk-plate i span{transition:transform .7s var(--ease),box-shadow .4s ease}
+.stk-plate i::before{transition:opacity .6s ease,scale .6s var(--ease),background-color .6s ease}
+.stk-plate.on i span{animation:stkFloat 3.6s ease-in-out infinite}
+.stk-plate.on i:nth-child(even) span{animation-delay:-1.8s}
+@keyframes stkFloat{50%{translate:-3px -3px}}
+.stk-item button{transition:color .45s ease,translate .5s var(--ease)}
+.stk-item button::after{transition:scale .6s var(--ease)}
+.stk-body{transition:grid-template-rows .7s var(--ease),visibility .7s}
+.stk-body p,.stk-body li{opacity:0;transform:translateY(10px);transition:opacity .25s ease,transform .5s var(--ease),translate .35s var(--ease),background-color .35s ease,box-shadow .35s ease,color .35s ease}
+.stk-item.on .stk-body p,.stk-item.on .stk-body li{opacity:1;transform:none;transition-duration:.5s,.7s,.35s,.35s,.35s,.35s;transition-delay:.12s,.12s,0s,0s,0s,0s}
+.stk-item.on .stk-body li:nth-child(2){transition-delay:.17s,.17s,0s,0s,0s,0s}
+.stk-item.on .stk-body li:nth-child(3){transition-delay:.22s,.22s,0s,0s,0s,0s}
+.stk-item.on .stk-body li:nth-child(4){transition-delay:.27s,.27s,0s,0s,0s,0s}
+.stk-item.on .stk-body li:nth-child(n+5){transition-delay:.32s,.32s,0s,0s,0s,0s}
+@media(max-width:900px){.stk-list{margin-top:0}}
+@media(prefers-reduced-motion:reduce){.stk *,.stk *::before{animation:none!important;transition:none!important}}

@@ -1,0 +1,19 @@
+
+/* Expertise: refined colour, icon, depth and hover tokens */
+.stk{--g900:#1F3323;--g700:#3D5A40;--g500:#526B50;--g200:#CBD8C3;--g100:#E8EEE3;--g50:#F4F7F1;
+ --sh1:0 1px 2px rgba(31,51,35,.08),0 0 0 1px rgba(31,51,35,.08);
+ --sh2:0 2px 4px rgba(31,51,35,.06),0 10px 20px -8px rgba(31,51,35,.22),0 0 0 1px rgba(31,51,35,.08)}
+.stk-view::before{content:"";position:absolute;inset:4% 0;background:radial-gradient(closest-side,rgba(130,148,120,.2),transparent)}
+.stk-plate{background:linear-gradient(135deg,#fff,var(--g50));border:1px solid var(--g200);box-shadow:-4px 4px 0 var(--g200),-9px 9px 0 rgba(203,216,195,.55),-26px 26px 36px -18px rgba(31,51,35,.28);transition:transform .45s var(--ease),translate .25s var(--ease),opacity .45s,border-color .25s,box-shadow .25s}
+.stk-plate i{border-radius:13px;box-shadow:var(--sh2);transition:translate .3s var(--ease),scale .3s var(--ease)}
+.stk-plate.on{background:linear-gradient(135deg,#6A8766,var(--g700));border-color:#86A081;box-shadow:-4px 4px 0 var(--g900),-9px 9px 0 rgba(31,51,35,.55),-34px 34px 48px -18px rgba(31,51,35,.42)}
+.stk-plate.hot{translate:0 0 14px;border-color:var(--g500)}
+.stk-plate i.hot{translate:0 0 22px;scale:1.14}
+.stk-item button{transition:color .25s,translate .25s var(--ease)}
+.stk-item:not(.on) button:hover,.stk-item.hot:not(.on) button{color:var(--g700);translate:8px 0}
+.stk-item button::after{width:8px;height:8px;background:var(--g500);box-shadow:0 0 0 5px var(--g100)}
+.stk-item.on button{color:var(--g900)}
+.stk-body li{display:flex;align-items:center;gap:8px;padding:5px 14px 5px 5px;background:#fff;box-shadow:var(--sh1);color:var(--g900);transition:translate .25s var(--ease),box-shadow .25s,background-color .25s}
+.stk-body li i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--g100);transition:background-color .25s}
+.stk-body li svg{width:18px;height:18px}
+@media(hover:hover){.stk-body li:hover{translate:0 -3px;box-shadow:var(--sh2);background:var(--g900);color:#fff}.stk-body li:hover i{background:#fff}}

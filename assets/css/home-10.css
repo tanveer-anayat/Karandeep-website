@@ -1,0 +1,8 @@
+
+#work .project::before{display:none!important}
+main{overflow-x:clip}
+/* switch off the older fade so two effects do not run together */
+@media(prefers-reduced-motion:no-preference){main :is(.head,.statement).pre{opacity:1;transform:none;translate:none;transition:none}}
+.tw-wait{opacity:0!important}
+.tw-in{transform-origin:left bottom;animation:var(--tw) 1s ease var(--twd,0s) backwards!important}
+@keyframes tw-swing{from{opacity:0}to{opacity:1}}
