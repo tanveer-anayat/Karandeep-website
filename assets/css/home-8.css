@@ -42,3 +42,5 @@
 .rx-reveal{transition:opacity .7s var(--ease) var(--d,0ms),translate .7s var(--ease) var(--d,0ms)}
 .rx-reveal.in{opacity:1;translate:0 0}
 @media(prefers-reduced-motion:reduce){.rx *,.rx *::before,.rx *::after{animation:none!important;transition:none!important}}
+
+.rx-faq .rx-faq-more { margin-top: 12px; }
