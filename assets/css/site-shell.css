@@ -18,7 +18,7 @@
   --gutter: clamp(20px, 4.5vw, 72px);
   --space: clamp(80px, 10vw, 152px);
 font:400 17px/1.65 var(--body);letter-spacing:-.01em;}
-:is(header.bar,footer.ft) *, :is(header.bar,footer.ft) *::before, :is(header.bar,footer.ft) *::after{box-sizing:border-box;margin:0;padding:0;}
+:is(header.bar,footer.ft) *::before, :is(header.bar,footer.ft) *::after{box-sizing:border-box;margin:0;padding:0;}
 header.bar a{color:inherit;}
 header.bar button{cursor:pointer;}
 header.bar .btn-ink{color:var(--white);}
