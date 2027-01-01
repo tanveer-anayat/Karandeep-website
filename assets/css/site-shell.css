@@ -183,3 +183,6 @@ header.bar .btn-ink:hover{ box-shadow: 0 6px 16px -8px rgba(38, 64, 38, .36); }
 header.bar nav a[aria-current="page"]:not(.btn){background-size:100% 2px;}
 header.bar nav .btn-ink{color:var(--white);}
 header.bar nav a:focus-visible,header.bar button:focus-visible{outline:3px solid var(--sage-text);outline-offset:3px;}
+
+details.is-closing summary i{background:transparent!important;color:inherit!important}
+details.is-closing summary i::after{transform:translate(-50%,-50%) rotate(90deg)!important}

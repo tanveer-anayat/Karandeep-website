@@ -13,3 +13,9 @@
 @media(min-width:901px){.ka-editorial h1{font-size:clamp(52px,4.8vw,70px)}.ke-intro{padding-block:clamp(52px,5.6vw,80px) 54px}.kf-hero{padding-block:clamp(52px,5.6vw,80px) 40px}}
 @media(max-width:640px){.kf-side{display:contents}.kf-side>label{order:0;margin:0 0 -13px}.kf-search{order:1;width:100%}.kf-cats{order:2;width:100%;margin:-10px 0 0}.kf-results{order:3}.kf-contact{order:4;width:100%;margin-top:8px}.kf-layout{gap:22px}}
 @media(prefers-reduced-motion:no-preference){.ke-intro-copy,.kf-hero>div{animation:ke-head-in .5s ease-out both}.ke-intro-aside,.kf-hero>.ke-lede{animation:ke-head-in .5s ease-out .07s both}@keyframes ke-head-in{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}}
+
+/* Project screenshots, price and FAQ contact */
+.ke-shot{margin:28px 0 0}.ke-shot img{display:block;width:100%;height:auto;border:1px solid var(--ke-rule);border-radius:6px}.ke-shot figcaption{font-size:14px;color:var(--ke-muted);margin-top:10px}.ke-shot figcaption strong{color:var(--ke-ink);margin-right:6px}
+.ke-panel .ke-rate{margin:0;padding:0;font-size:13px}.ke-rate span{display:block}.ke-rate strong{display:block;font:700 22px/1.3 var(--display);color:var(--ke-ink)}
+.kf-contact .kf-wa{display:flex;margin:14px 0 4px;color:#fff}
+.ke-work .ke-quote{margin-top:0}
