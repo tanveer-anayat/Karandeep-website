@@ -1,6 +1,6 @@
 
 .inquiry{background:#fff;color:var(--ink);padding:clamp(72px,11vw,160px) var(--gutter)}
-.inquiry-shell{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(48px,9vw,144px);max-width:1160px;margin:auto;align-items:start}
+.inquiry-shell{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(48px,9vw,144px);max-width:1600px;margin:auto;align-items:start}
 .inquiry-hide,.inquiry-form-heading{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .inquiry #inquiry-title{font:700 clamp(38px,4.6vw,64px)/1.04 var(--display);letter-spacing:-.045em}
 .inquiry-intro-copy{margin-top:24px;max-width:36ch;font-size:17px;line-height:1.7;color:var(--soft)}

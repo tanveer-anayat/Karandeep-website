@@ -22,3 +22,7 @@ footer.ft,
 #main > .process:has(> .wrap) {
   padding-inline: 0;
 }
+
+/* About banner: background full-bleed, content on the shared grid. */
+#banner .who { left: max(var(--site-gutter), calc((100% - var(--site-max-width)) / 2)); }
+#banner.banner { padding-inline: var(--site-inset); justify-content: space-between; }

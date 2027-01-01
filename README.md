@@ -24,3 +24,6 @@ Added services.html and faq.html, with shared editorial.css and editorial.js. Sh
 All 16 pages load `assets/css/layout-width.css`. The main layout, header and footer use a common 1600px maximum **content** width (excluding side gutters); full-width backgrounds are preserved. Article text retains its narrower readable measure. The latest standalone blog, article detail and preview demo are also included in `src/pages/` so the build does not discard their refinements.
 
 To publish from this extracted Git repository, run `node build.mjs`, `git status`, `git add -A`, `git commit -m "Standardize site layout to 1600px"`, then `git push origin main`. If the remote has changed, integrate those changes before pushing; do not force-push.
+
+## Latest update
+Added about.html to the menu. Page containers use a 1600px maximum. The nine short blog pages now use the blog details layout (excerpt only until full text is added). The preview demo page was removed.
