@@ -1,8 +1,17 @@
 (()=>{
  const links=[...document.querySelectorAll('[data-service]')], panels=[...document.querySelectorAll('.ke-panel')];
  if(links.length){
-  const select=(id,animate=false)=>{if(!panels.some(p=>p.id===id))id=panels[0].id;panels.forEach(p=>{p.hidden=p.id!==id;p.classList.remove('is-entering');if(!p.hidden&&animate){void p.offsetWidth;p.classList.add('is-entering')}});links.forEach(a=>a.setAttribute('aria-current',String(a.dataset.service===id)));};
-  select(location.hash.slice(1));links.forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();select(a.dataset.service,true);history.replaceState(null,'','#'+a.dataset.service);if(matchMedia('(max-width:640px)').matches)document.getElementById(a.dataset.service).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});}));addEventListener('hashchange',()=>select(location.hash.slice(1)));
+  const calm=matchMedia('(prefers-reduced-motion: reduce)'), nav=document.querySelector('.ke-service-nav');
+  let current='', frame=0;
+  const mark=id=>{if(id===current)return;current=id;links.forEach(a=>{const on=a.dataset.service===id;a.setAttribute('aria-current',String(on));if(on&&nav.scrollWidth>nav.clientWidth)nav.scrollTo({left:a.offsetLeft-(nav.clientWidth-a.offsetWidth)/2,behavior:calm.matches?'auto':'smooth'});});};
+  const spy=()=>{frame=0;const line=innerHeight*.4;let id=panels[0].id;panels.forEach(p=>{if(p.getBoundingClientRect().top<=line)id=p.id});mark(id);};
+  const schedule=()=>{if(!frame)frame=requestAnimationFrame(spy)};
+  addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule,{passive:true});spy();
+  links.forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();document.getElementById(a.dataset.service).scrollIntoView({behavior:calm.matches?'auto':'smooth',block:'start'});history.replaceState(null,'','#'+a.dataset.service);}));
+  if('IntersectionObserver' in window&&!calm.matches){
+   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-entering');io.unobserve(e.target)}}),{threshold:.08});
+   panels.forEach(p=>{if(p.getBoundingClientRect().top>innerHeight)io.observe(p)});
+  }
  }
  document.querySelectorAll('.ke-project-image img').forEach(img=>{const fail=()=>{img.hidden=true};img.addEventListener('error',fail);if(img.complete&&!img.naturalWidth)fail();});
  const input=document.getElementById('faq-search');if(!input)return;

@@ -19,3 +19,7 @@
 .ke-panel .ke-rate{margin:0;padding:0;font-size:13px}.ke-rate span{display:block}.ke-rate strong{display:block;font:700 22px/1.3 var(--display);color:var(--ke-ink)}
 .kf-contact .kf-wa{display:flex;margin:14px 0 4px;color:#fff}
 .ke-work .ke-quote{margin-top:0}
+
+/* Services scroll through one by one; the menu stays in view and follows. */
+.ke-service-nav{position:sticky;top:105px}.ke-panel,.ke-panel:last-child{margin-bottom:24px}.ke-panel:last-child{margin-bottom:0}.ke-panel.is-entering{animation-duration:.5s}@media(min-width:641px){.ke-panel{scroll-margin-top:16px}}
+@media(max-width:640px){.ke-service-layout{display:block}.ke-service-nav{display:flex;overflow-x:auto;gap:8px;top:var(--ke-nav-top,72px);z-index:5;background:var(--ke-bg);padding:10px 0;margin-bottom:16px;border:0;border-bottom:1px solid var(--ke-rule);scrollbar-width:none}.ke-service-nav a{flex:none;display:flex;white-space:nowrap;border:1px solid var(--ke-rule);border-radius:999px;min-height:44px;padding:10px 14px}.ke-service-nav a[aria-current=true]:before{display:none}.ke-panel{scroll-margin-top:60px}}
