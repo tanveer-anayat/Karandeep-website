@@ -1,0 +1,24 @@
+/* Shared 1600px content grid. Full-bleed section backgrounds stay intact. */
+:root {
+  --site-max-width: 1600px;
+  --site-gutter: clamp(20px, 4.5vw, 72px);
+  --site-inset: max(var(--site-gutter), calc((100% - var(--site-max-width)) / 2));
+}
+
+/* Match the content edges of the header, footer and each full-width section. */
+header.bar,
+footer.ft,
+#main > :is(.hero, .places, .work, .services, .about, .words, .process, .rx, .inquiry, .bl, .ke-wrap) {
+  padding-inline: var(--site-inset);
+}
+
+/* The contact page uses centered wrappers rather than padded sections. */
+#main .wrap {
+  width: min(var(--site-max-width), calc(100% - 2 * var(--site-gutter)));
+  max-width: var(--site-max-width);
+  margin-inline: auto;
+}
+/* Its process background is full-bleed; the inner wrapper supplies the inset. */
+#main > .process:has(> .wrap) {
+  padding-inline: 0;
+}
